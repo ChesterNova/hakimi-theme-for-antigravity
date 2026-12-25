@@ -25,6 +25,10 @@ class SafetyTests(unittest.TestCase):
         self.tree = self.root / 'web_bundle_theme_dir'
         self.app = self.root / 'app.asar'
         self.app.write_bytes(sample_asar(b'original'))
+        # The installer copies permissions from ASAR_PATH, even for backup writes.
+        app_path = patch.object(installer, 'ASAR_PATH', str(self.app))
+        app_path.start()
+        self.addCleanup(app_path.stop)
 
     def install(self, text):
         def build(path):
@@ -36,8 +40,7 @@ class SafetyTests(unittest.TestCase):
         self.tree.mkdir()
         mine = self.tree / 'mine.txt'
         mine.write_text('keep')
-        with patch.object(installer, 'ASAR_PATH', str(self.app)), patch.object(
-                installer, 'BUNDLE_DIR', str(self.tree)):
+        with patch.object(installer, 'BUNDLE_DIR', str(self.tree)):
             installer.uninstall_bundle()
         with self.assertRaises(SystemExit), self.install('replace'):
             self.fail('Unexpected replacement')
