@@ -1,0 +1,14 @@
+name: 功能建议 / Feature request
+description: 描述希望改善的使用场景 / Suggest an improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: usecase
+    attributes:
+      label: 使用场景与期望效果 / Use case and desired behavior
+    validations:
+      required: true
+  - type: textarea
+    id: assets
+    attributes:
+      label: 如涉及素材，请注明来源与使用许可 / Asset sources and permissions, if relevant

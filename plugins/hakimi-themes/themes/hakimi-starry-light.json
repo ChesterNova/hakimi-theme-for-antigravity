@@ -1,0 +1,62 @@
+{
+  "id": "hakimi-starry-light",
+  "label": "哈基米·星窗 (Hakimi Starry)",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4EFFF",
+    "foreground": "#221B3F",
+    "primary": "#6F4BF2",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#5534C6",
+    "sidebar": "#EAE3FC",
+    "card": "#FCFAFFCC",
+    "homeGlow": "#7654F629",
+    "border": "#826AD633",
+    "cardBorder": "#826AD638",
+    "link": "#6441E8",
+    "success": "#047857",
+    "warning": "#AA4D06",
+    "error": "#BE123C",
+    "sidebarStrong": "#E4DBFA",
+    "cardStrong": "#FFFFFFF0",
+    "borderStrong": "#7654F652",
+    "cardBorderStrong": "#7654F65C"
+  },
+  "syntax": {
+    "comment": "#6D6191",
+    "punctuation": "#5C4F85",
+    "property": "#A21CAF",
+    "deleted": "#BE123C",
+    "inserted": "#047857",
+    "tag": "#7C3AED",
+    "constant": "#AA4D06",
+    "number": "#AA4D06",
+    "string": "#0F766E",
+    "attrName": "#0369A1",
+    "builtin": "#0D9488",
+    "operator": "#4338CA",
+    "variable": "#2E2258",
+    "attrValue": "#0F766E",
+    "keyword": "#6D28D9",
+    "function": "#BE185D",
+    "className": "#0369A1",
+    "regex": "#C2410C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/bg_home_4k.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/bg_chat_4k.webp",
+      "rendering": "auto",
+      "opacity": 0.72
+    },
+    "chatColumn": {
+      "src": "assets/chat_col_light.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

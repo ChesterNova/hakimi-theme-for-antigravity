@@ -1,0 +1,62 @@
+{
+  "id": "hakimi-live-dark",
+  "label": "哈基米·流光星窗 (Hakimi Live)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141028",
+    "foreground": "#EFEAFF",
+    "primary": "#7350F5",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#C4B5FD",
+    "sidebar": "#181230",
+    "card": "#1D1738D9",
+    "homeGlow": "#9B7BFF2E",
+    "border": "#A88EFF33",
+    "cardBorder": "#BAA4FF38",
+    "link": "#B59CFF",
+    "success": "#34D399",
+    "warning": "#FBBF24",
+    "error": "#FB7185",
+    "sidebarStrong": "#1B1536",
+    "cardStrong": "#221B42F0",
+    "borderStrong": "#A88EFF5C",
+    "cardBorderStrong": "#BAA4FF66"
+  },
+  "syntax": {
+    "comment": "#8B7FB5",
+    "punctuation": "#B4A8DC",
+    "property": "#F472B6",
+    "deleted": "#FB7185",
+    "inserted": "#6EE7B7",
+    "tag": "#C084FC",
+    "constant": "#FBBF24",
+    "number": "#FBBF24",
+    "string": "#6EE7B7",
+    "attrName": "#7DD3FC",
+    "builtin": "#5EEAD4",
+    "operator": "#A5B4FC",
+    "variable": "#EDE9FE",
+    "attrValue": "#6EE7B7",
+    "keyword": "#C084FC",
+    "function": "#F472B6",
+    "className": "#7DD3FC",
+    "regex": "#FDBA74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/bg_home_anim_night.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/bg_chat_night_4k.webp",
+      "rendering": "auto",
+      "opacity": 0.84
+    },
+    "chatColumn": {
+      "src": "assets/chat_col_dark.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

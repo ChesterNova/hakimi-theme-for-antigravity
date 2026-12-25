@@ -1,0 +1,27 @@
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local backups & logs
+*.bak
+*.old
+*.tmp
+*.log
+
+# Local credentials and client runtime files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+app.asar*
+web_bundle_theme_dir/
+.gemini/
+app_storage.json
+antigravity_state.pbtxt

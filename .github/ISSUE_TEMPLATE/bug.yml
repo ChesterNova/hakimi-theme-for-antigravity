@@ -1,0 +1,27 @@
+name: 故障反馈 / Bug report
+description: 安装、卸载、主题或桌宠异常 / Report a reproducible problem
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "请隐藏邮箱、令牌、个人路径和对话。Redact private data. Report security issues privately via Security."
+  - type: input
+    id: environment
+    attributes:
+      label: 系统、客户端及主题版本 / OS, Antigravity and theme versions
+      placeholder: Windows 11, Antigravity 2.43.1, Hakimi 1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 安装方式 / Installation
+      options: ["原生插件 / Plugin only", "完整增强 / Full UI", "其他 / Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤、预期和实际结果 / Steps, expected and actual behavior
+    validations:
+      required: true
